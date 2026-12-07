@@ -1,0 +1,16 @@
+{
+  "tokenizer_class": "PreTrainedTokenizerFast",
+  "bos_token": "<|eos|>",
+  "eos_token": "<|eos|>",
+  "pad_token": null,
+  "unk_token": null,
+  "add_bos_token": false,
+  "add_eos_token": false,
+  "model_max_length": 512,
+  "model_input_names": [
+    "input_ids"
+  ],
+  "name_or_path": "pebble-bpe-2048",
+  "eos_token_id": 0,
+  "vocab_size": 2048
+}
